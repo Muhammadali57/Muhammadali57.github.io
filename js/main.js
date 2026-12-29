@@ -595,4 +595,11 @@
   }
 
   $('#year').textContent = new Date().getFullYear();
+
+
+  // Seasonal snow effect — disable by setting SNOW_ENABLED to false.
+  const SNOW_ENABLED = true;
+  const snowLayer = document.getElementById('seasonalSnow');
+  if (snowLayer && !SNOW_ENABLED) snowLayer.remove();
+
 })();
